@@ -3,8 +3,8 @@
 ## My name is Federico aka FLYwithPEACE 👋
 - 🎓 I graduated as Enviromental Engineer.
 - 📚 I am currently learning web development and data science.
-- 👊 I compete in hackathons for fun.
-- 📅 2024 resolution: Develop my first Deep Learning capable program.
+- 👊 I don't compete in hackathons anymore.
+- 📅 2026 resolution: Reject vibecoding until Agents break me.
 
 ### Contact me:
 [<img align='left' width='22px' src='https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg'/>][gmail]
